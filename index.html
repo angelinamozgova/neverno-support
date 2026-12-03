@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <!-- block: Meta — публичная поддержка neverno (без исходного кода) -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Поддержка приложения «Фанты: Я никогда не…» (neverno)." />
+  <title>Поддержка · neverno</title>
+  <!-- end: Meta -->
+  <style>
+    /* block: SupportPageStyles — тёмная страница поддержки */
+    :root {
+      --bg: #0e0e12;
+      --card: #1a1a22;
+      --text: #f2f0f6;
+      --muted: #9b94a8;
+      --accent: #5b6cff;
+      --line: rgba(255, 255, 255, 0.1);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(ellipse 80% 60% at 50% -20%, #2a2440, var(--bg));
+      color: var(--text);
+      line-height: 1.55;
+      min-height: 100vh;
+    }
+    .wrap { max-width: 560px; margin: 0 auto; padding: 2.5rem 1.25rem 3rem; }
+    h1 { font-size: 1.65rem; font-weight: 800; margin: 0 0 0.35rem; letter-spacing: -0.02em; }
+    .sub { color: var(--muted); font-size: 0.95rem; margin: 0 0 1.75rem; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 1.25rem 1.35rem;
+      margin-bottom: 1rem;
+    }
+    .card h2 {
+      margin: 0 0 0.65rem;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--accent);
+      font-weight: 700;
+    }
+    .card p { margin: 0; font-size: 0.95rem; }
+    a { color: #c4bcff; }
+    a.mail { display: inline-block; margin-top: 0.5rem; font-weight: 700; font-size: 1.05rem; }
+    ul { margin: 0.5rem 0 0; padding-left: 1.2rem; color: var(--muted); font-size: 0.9rem; }
+    li { margin-bottom: 0.35rem; }
+    footer { margin-top: 2rem; font-size: 0.78rem; color: var(--muted); }
+    /* end: SupportPageStyles */
+  </style>
+</head>
+<body>
+  <!-- start: support-main — текст для пользователей и Apple -->
+  <main class="wrap">
+    <h1>Фанты: Я никогда не…</h1>
+    <p class="sub">Офлайн-игра с колодами для компании. Здесь только помощь — без доступа к коду приложения.</p>
+
+    <section class="card">
+      <h2>Написать в поддержку</h2>
+      <p>Баги, идеи, вопросы по App Store — на email. В теме укажите <strong>neverno</strong>.</p>
+      <a class="mail" href="mailto:mozgovaange@gmail.com?subject=neverno%20%E2%80%94%20%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%BA%D0%B0">mozgovaange@gmail.com</a>
+    </section>
+
+    <section class="card">
+      <h2>Что указать в письме</h2>
+      <ul>
+        <li>модель iPhone и версия iOS;</li>
+        <li>версия приложения из App Store;</li>
+        <li>шаги до ошибки (скриншот — по желанию).</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Частые вопросы</h2>
+      <ul>
+        <li><strong>Нужен интернет?</strong> Нет, играет офлайн.</li>
+        <li><strong>Колода 18+?</strong> После подтверждения возраста на главном экране.</li>
+        <li><strong>Язык?</strong> Иконка глобуса справа вверху на главной.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Конфиденциальность</h2>
+      <p>Регистрация в приложении не нужна. Переписка по email — обычная почта между вами и разработчиком.</p>
+    </section>
+
+    <footer>© 2026 Angelina Mozgova · neverno</footer>
+  </main>
+  <!-- end: support-main -->
+</body>
+</html>
